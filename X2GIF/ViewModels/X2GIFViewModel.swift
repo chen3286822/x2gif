@@ -45,8 +45,9 @@ final class X2GIFViewModel {
     private let pipeline = XMediaPipeline()
     private let photoSaver = PhotoLibrarySaver()
     private var activeTask: Task<Void, Never>?
-    private var lastProcessedClipboardText: String?
+    private var lastProcessedClipboardText: String? = AppSharedSettings.lastAutoProcessedText
     private var lastCheckedChangeCount: Int = -1
+    private var isCheckingClipboard: Bool = false
 
     init() {
         Task {
@@ -66,7 +67,7 @@ final class X2GIFViewModel {
             return
         }
         inputURL = first
-        lastProcessedClipboardText = first
+        recordProcessedClipboard(first)
         processAndSaveCurrentInput()
     }
 
@@ -82,7 +83,7 @@ final class X2GIFViewModel {
     }
 
     func checkClipboardIfNeeded() {
-        guard autoDetectClipboard, !isProcessing else { return }
+        guard autoDetectClipboard, !isProcessing, !isCheckingClipboard else { return }
 
         #if canImport(UIKit)
         let pasteboard = UIPasteboard.general
@@ -91,18 +92,9 @@ final class X2GIFViewModel {
         lastCheckedChangeCount = currentCount
 
         // Check hasURLs first so iOS doesn't prompt when clipboard has no URL
-        guard pasteboard.hasURLs || pasteboard.hasStrings else { return }
         guard pasteboard.hasURLs else { return }
-
         guard let text = pasteboard.string?.trimmingCharacters(in: .whitespacesAndNewlines),
-              !text.isEmpty,
-              text != lastProcessedClipboardText else { return }
-
-        if XLinkParser.parse(text) != nil || XLinkParser.extractCandidateURL(from: text).map(XLinkParser.isShortLink) == true {
-            lastProcessedClipboardText = text
-            inputURL = text
-            processAndSaveCurrentInput()
-        }
+              !text.isEmpty else { return }
         #elseif canImport(AppKit)
         let pasteboard = NSPasteboard.general
         let currentCount = pasteboard.changeCount
@@ -110,15 +102,52 @@ final class X2GIFViewModel {
         lastCheckedChangeCount = currentCount
 
         guard let text = pasteboard.string(forType: .string)?.trimmingCharacters(in: .whitespacesAndNewlines),
-              !text.isEmpty,
-              text != lastProcessedClipboardText else { return }
-
-        if XLinkParser.parse(text) != nil || XLinkParser.extractCandidateURL(from: text).map(XLinkParser.isShortLink) == true {
-            lastProcessedClipboardText = text
-            inputURL = text
-            processAndSaveCurrentInput()
-        }
+              !text.isEmpty else { return }
+        #else
+        return
         #endif
+
+        // Skip if already auto-processed before (persisted across app launches)
+        if text == lastProcessedClipboardText || text == AppSharedSettings.lastAutoProcessedText {
+            return
+        }
+
+        let parsed = XLinkParser.parse(text)
+        let isShortXLink = parsed == nil && XLinkParser.extractCandidateURL(from: text).map(XLinkParser.isShortLink) == true
+        guard parsed != nil || isShortXLink else { return }
+
+        if let tweetID = parsed?.tweetID, tweetID == AppSharedSettings.lastAutoProcessedTweetID {
+            recordProcessedClipboard(text, tweetID: tweetID)
+            return
+        }
+
+        isCheckingClipboard = true
+        Task { [weak self] in
+            guard let self else { return }
+            defer { self.isCheckingClipboard = false }
+
+            // Load persisted history so we never auto-reparse a tweet already saved before
+            let persistedHistory = await HistoryStore.shared.loadItems()
+            self.history = persistedHistory
+
+            if let tweetID = parsed?.tweetID,
+               persistedHistory.contains(where: { $0.tweetID == tweetID }) {
+                self.recordProcessedClipboard(text, tweetID: tweetID)
+                return
+            }
+
+            self.recordProcessedClipboard(text, tweetID: parsed?.tweetID)
+            self.inputURL = text
+            self.processAndSaveCurrentInput()
+        }
+    }
+
+    private func recordProcessedClipboard(_ text: String, tweetID: String? = nil) {
+        lastProcessedClipboardText = text
+        AppSharedSettings.lastAutoProcessedText = text
+        if let id = tweetID ?? XLinkParser.parse(text)?.tweetID {
+            AppSharedSettings.lastAutoProcessedTweetID = id
+        }
     }
 
     func processAndSaveCurrentInput() {
@@ -168,6 +197,7 @@ final class X2GIFViewModel {
                 self.latestSummary = summary
                 self.progress = 1.0
                 self.isProcessing = false
+                self.recordProcessedClipboard(trimmed, tweetID: summary.tweet.id)
                 self.history = await HistoryStore.shared.loadItems()
                 self.triggerSuccessHaptic()
                 self.showToast(summary.summaryMessage)

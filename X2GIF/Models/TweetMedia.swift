@@ -247,9 +247,27 @@ enum AppSharedSettings {
     static let appGroupID = "group.com.x2gif.shared"
     static let presetKey = "x2gif.selectedPreset"
     static let autoDetectClipboardKey = "x2gif.autoDetectClipboard"
+    static let lastAutoProcessedTextKey = "x2gif.lastAutoProcessedText"
+    static let lastAutoProcessedTweetIDKey = "x2gif.lastAutoProcessedTweetID"
 
     static var defaults: UserDefaults {
         UserDefaults(suiteName: appGroupID) ?? .standard
+    }
+
+    static var lastAutoProcessedText: String? {
+        get { defaults.string(forKey: lastAutoProcessedTextKey) ?? UserDefaults.standard.string(forKey: lastAutoProcessedTextKey) }
+        set {
+            defaults.set(newValue, forKey: lastAutoProcessedTextKey)
+            UserDefaults.standard.set(newValue, forKey: lastAutoProcessedTextKey)
+        }
+    }
+
+    static var lastAutoProcessedTweetID: String? {
+        get { defaults.string(forKey: lastAutoProcessedTweetIDKey) ?? UserDefaults.standard.string(forKey: lastAutoProcessedTweetIDKey) }
+        set {
+            defaults.set(newValue, forKey: lastAutoProcessedTweetIDKey)
+            UserDefaults.standard.set(newValue, forKey: lastAutoProcessedTweetIDKey)
+        }
     }
 
     static var selectedPreset: GIFExportPreset {
