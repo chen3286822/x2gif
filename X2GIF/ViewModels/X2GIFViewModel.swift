@@ -67,8 +67,8 @@ final class X2GIFViewModel {
             return
         }
         inputURL = first
+        errorMessage = nil
         recordProcessedClipboard(first)
-        processAndSaveCurrentInput()
     }
 
     func handleIncomingURL(_ url: URL) {
@@ -138,7 +138,8 @@ final class X2GIFViewModel {
 
             self.recordProcessedClipboard(text, tweetID: parsed?.tweetID)
             self.inputURL = text
-            self.processAndSaveCurrentInput()
+            self.errorMessage = nil
+            self.showToast("已识别剪贴板 X 链接，点击“解析并保存”开始")
         }
     }
 

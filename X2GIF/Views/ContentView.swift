@@ -144,7 +144,7 @@ private struct XLinkDownloaderView: View {
                     .font(.headline)
                 Spacer()
                 if viewModel.autoDetectClipboard {
-                    Text("自动识别剪贴板")
+                    Text("自动填入剪贴板")
                         .font(.caption2.weight(.medium))
                         .foregroundStyle(.green)
                         .padding(.horizontal, 8)
@@ -380,7 +380,7 @@ private struct XLinkDownloaderView: View {
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(Color.accentColor)
 
-            tipRow(num: "1", text: "复制 X 链接后打开本 App，自动识别剪贴板并保存相册")
+            tipRow(num: "1", text: "复制 X 链接后打开本 App，自动填入输入框，选好档位点“解析并保存”")
             tipRow(num: "2", text: "在 X 中点“分享” → 选择 X2GIF，无需切换 App 直接保存")
             tipRow(num: "3", text: "在系统“快捷指令”中搜索“保存 X 动图/视频到相册”自由编排")
         }
@@ -518,7 +518,7 @@ private struct SettingsSheetView: View {
         NavigationStack {
             Form {
                 Section("自动化") {
-                    Toggle("打开 App 自动识别剪贴板 X 链接", isOn: $viewModel.autoDetectClipboard)
+                    Toggle("打开 App 自动填入剪贴板 X 链接", isOn: $viewModel.autoDetectClipboard)
                     #if os(iOS)
                     VStack(alignment: .leading, spacing: 6) {
                         Text("关闭“是否允许粘贴”弹窗")
