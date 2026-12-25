@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>X2GIF</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.x2gif.app</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>x2gif</string>
+			</array>
+		</dict>
+	</array>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>X2GIF 需要相册写入权限，用于将从 X 解析并转换的 GIF 动图保存到您的系统相册。</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>X2GIF 需要相册权限，用于将转换后的 GIF 动图保存到您的系统相册。</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>AccentColor</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<key>UIInterfaceOrientationPortrait</key>
+		<string>UIInterfaceOrientationPortrait</string>
+		<key>UIInterfaceOrientationLandscapeLeft</key>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<key>UIInterfaceOrientationLandscapeRight</key>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<key>UIInterfaceOrientationPortrait</key>
+		<string>UIInterfaceOrientationPortrait</string>
+		<key>UIInterfaceOrientationPortraitUpsideDown</key>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<key>UIInterfaceOrientationLandscapeLeft</key>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<key>UIInterfaceOrientationLandscapeRight</key>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>
