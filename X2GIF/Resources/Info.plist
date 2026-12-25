@@ -26,7 +26,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>com.x2gif.app</string>
+			<string>local.kamichen.x2gif</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>x2gif</string>

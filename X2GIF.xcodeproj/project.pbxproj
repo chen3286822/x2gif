@@ -7,33 +7,33 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		6B2BE01D43D1C1ABD38C5FCB /* X2GIFApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FDAF6085E43C875A487E605 /* X2GIFApp.swift */; };
-		9A90684E659304CD8DE621FB /* TweetMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBD753528010EB3E42E0136 /* TweetMedia.swift */; };
-		6F9260A58ADD1088E03B88FA /* TweetMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBD753528010EB3E42E0136 /* TweetMedia.swift */; };
-		6A6B31F579F5780E0722ABEA /* XLinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB0180C03541109BA9373B0 /* XLinkParser.swift */; };
-		F3221A1A36EEE01B71E3532D /* XLinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB0180C03541109BA9373B0 /* XLinkParser.swift */; };
-		FF184851F85E01A6D8827C2F /* XTweetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E50AFD608F85B0BAD8F51E /* XTweetService.swift */; };
-		E710FE031AC6FEEE9830CEBC /* XTweetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E50AFD608F85B0BAD8F51E /* XTweetService.swift */; };
-		86429B4310DF3013B3A1C5CF /* VideoToGIFConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E2A84720400DB6B127D4D9C /* VideoToGIFConverter.swift */; };
-		88E7E4B53A1A79D62DBB0598 /* VideoToGIFConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E2A84720400DB6B127D4D9C /* VideoToGIFConverter.swift */; };
-		57C29637805A3DB08C42CA72 /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = C99724526843E3874F411DFA /* PhotoLibrarySaver.swift */; };
-		12F79071E554321B1F3C3206 /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = C99724526843E3874F411DFA /* PhotoLibrarySaver.swift */; };
-		BC0ABBA323BA7E68D156D0BD /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D02646B85169F3A37C80B1 /* HistoryStore.swift */; };
-		E45AB9BFBE37593C05363AC3 /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D02646B85169F3A37C80B1 /* HistoryStore.swift */; };
-		8A319436354CE19A6B3BD060 /* XWebSessionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F37EEDBAB9F513102E39A88 /* XWebSessionService.swift */; };
-		87C0134657BDC2D1C2263B7D /* XMediaPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8DF84F49691A08EE1B4C9CC /* XMediaPipeline.swift */; };
-		2837F19890E2BA242394257E /* XMediaPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8DF84F49691A08EE1B4C9CC /* XMediaPipeline.swift */; };
-		4B7DB6B4EECA62B0690EFD2C /* SaveXMediaIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0EB53C5A4BFCF371FFD8BF5 /* SaveXMediaIntent.swift */; };
-		BEFE8E8F424A233B5FEA2F98 /* X2GIFViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213AE738214E84436977F402 /* X2GIFViewModel.swift */; };
-		6F6877F4CBB978B90E34285A /* AnimatedGIFView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A53ADEB7032AB4ECF2EDD59 /* AnimatedGIFView.swift */; };
-		7EDC76206206C56371D0E0AD /* XLoginSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9308FDAAC31447B6DD466048 /* XLoginSheetView.swift */; };
+		0AC0D22B04B21951FC7C3B85 /* X2GIFShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6AEACAF242384FB5992A8D33 /* X2GIFShareExtension.appex */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		0C9D54D3491C5C7887C89540 /* MediaResultCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB3BDD4D78122F52B04E2C4D /* MediaResultCard.swift */; };
+		12F79071E554321B1F3C3206 /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = C99724526843E3874F411DFA /* PhotoLibrarySaver.swift */; };
+		1F7EE8A67ABBEAE925B83824 /* X2GIFTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04402BD622BA70D0EE5FB99E /* X2GIFTests.swift */; };
+		2837F19890E2BA242394257E /* XMediaPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8DF84F49691A08EE1B4C9CC /* XMediaPipeline.swift */; };
+		47BAD4D684F39C0D92B31299 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4B2E1175C9CF554596D9AC47 /* Assets.xcassets */; };
+		4B7DB6B4EECA62B0690EFD2C /* SaveXMediaIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0EB53C5A4BFCF371FFD8BF5 /* SaveXMediaIntent.swift */; };
+		57C29637805A3DB08C42CA72 /* PhotoLibrarySaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = C99724526843E3874F411DFA /* PhotoLibrarySaver.swift */; };
+		6A6B31F579F5780E0722ABEA /* XLinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB0180C03541109BA9373B0 /* XLinkParser.swift */; };
+		6B2BE01D43D1C1ABD38C5FCB /* X2GIFApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FDAF6085E43C875A487E605 /* X2GIFApp.swift */; };
+		6F6877F4CBB978B90E34285A /* AnimatedGIFView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A53ADEB7032AB4ECF2EDD59 /* AnimatedGIFView.swift */; };
+		6F9260A58ADD1088E03B88FA /* TweetMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBD753528010EB3E42E0136 /* TweetMedia.swift */; };
+		7EDC76206206C56371D0E0AD /* XLoginSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9308FDAAC31447B6DD466048 /* XLoginSheetView.swift */; };
+		86429B4310DF3013B3A1C5CF /* VideoToGIFConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E2A84720400DB6B127D4D9C /* VideoToGIFConverter.swift */; };
+		87C0134657BDC2D1C2263B7D /* XMediaPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8DF84F49691A08EE1B4C9CC /* XMediaPipeline.swift */; };
+		88E7E4B53A1A79D62DBB0598 /* VideoToGIFConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E2A84720400DB6B127D4D9C /* VideoToGIFConverter.swift */; };
+		8A319436354CE19A6B3BD060 /* XWebSessionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F37EEDBAB9F513102E39A88 /* XWebSessionService.swift */; };
 		8C5774D60072C481907F32B5 /* VideoToGIFTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28759393C322F08142679C8D /* VideoToGIFTabView.swift */; };
+		9A90684E659304CD8DE621FB /* TweetMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBD753528010EB3E42E0136 /* TweetMedia.swift */; };
+		BC0ABBA323BA7E68D156D0BD /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D02646B85169F3A37C80B1 /* HistoryStore.swift */; };
+		BEFE8E8F424A233B5FEA2F98 /* X2GIFViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213AE738214E84436977F402 /* X2GIFViewModel.swift */; };
 		C8DD022600BD72E8C0654CA7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 775F1E3B20904374AF9873E8 /* ContentView.swift */; };
 		D1F15FAE232A3B95216D1936 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63A1110FE16FBB26787D4561 /* ShareViewController.swift */; };
-		1F7EE8A67ABBEAE925B83824 /* X2GIFTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04402BD622BA70D0EE5FB99E /* X2GIFTests.swift */; };
-		47BAD4D684F39C0D92B31299 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4B2E1175C9CF554596D9AC47 /* Assets.xcassets */; };
-		0AC0D22B04B21951FC7C3B85 /* X2GIFShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6AEACAF242384FB5992A8D33 /* X2GIFShareExtension.appex */; platformFilters = (ios, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E45AB9BFBE37593C05363AC3 /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D02646B85169F3A37C80B1 /* HistoryStore.swift */; };
+		E710FE031AC6FEEE9830CEBC /* XTweetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E50AFD608F85B0BAD8F51E /* XTweetService.swift */; };
+		F3221A1A36EEE01B71E3532D /* XLinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB0180C03541109BA9373B0 /* XLinkParser.swift */; };
+		FF184851F85E01A6D8827C2F /* XTweetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E50AFD608F85B0BAD8F51E /* XTweetService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -68,34 +68,34 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		3FDAF6085E43C875A487E605 /* X2GIFApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "X2GIFApp.swift"; path = "X2GIF/X2GIFApp.swift"; sourceTree = SOURCE_ROOT; };
-		ECBD753528010EB3E42E0136 /* TweetMedia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TweetMedia.swift"; path = "X2GIF/Models/TweetMedia.swift"; sourceTree = SOURCE_ROOT; };
-		2DB0180C03541109BA9373B0 /* XLinkParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "XLinkParser.swift"; path = "X2GIF/Services/XLinkParser.swift"; sourceTree = SOURCE_ROOT; };
-		83E50AFD608F85B0BAD8F51E /* XTweetService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "XTweetService.swift"; path = "X2GIF/Services/XTweetService.swift"; sourceTree = SOURCE_ROOT; };
-		1E2A84720400DB6B127D4D9C /* VideoToGIFConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "VideoToGIFConverter.swift"; path = "X2GIF/Services/VideoToGIFConverter.swift"; sourceTree = SOURCE_ROOT; };
-		C99724526843E3874F411DFA /* PhotoLibrarySaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PhotoLibrarySaver.swift"; path = "X2GIF/Services/PhotoLibrarySaver.swift"; sourceTree = SOURCE_ROOT; };
-		67D02646B85169F3A37C80B1 /* HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HistoryStore.swift"; path = "X2GIF/Services/HistoryStore.swift"; sourceTree = SOURCE_ROOT; };
-		8F37EEDBAB9F513102E39A88 /* XWebSessionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "XWebSessionService.swift"; path = "X2GIF/Services/XWebSessionService.swift"; sourceTree = SOURCE_ROOT; };
-		D8DF84F49691A08EE1B4C9CC /* XMediaPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "XMediaPipeline.swift"; path = "X2GIF/Services/XMediaPipeline.swift"; sourceTree = SOURCE_ROOT; };
-		C0EB53C5A4BFCF371FFD8BF5 /* SaveXMediaIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SaveXMediaIntent.swift"; path = "X2GIF/Intents/SaveXMediaIntent.swift"; sourceTree = SOURCE_ROOT; };
-		213AE738214E84436977F402 /* X2GIFViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "X2GIFViewModel.swift"; path = "X2GIF/ViewModels/X2GIFViewModel.swift"; sourceTree = SOURCE_ROOT; };
-		4A53ADEB7032AB4ECF2EDD59 /* AnimatedGIFView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnimatedGIFView.swift"; path = "X2GIF/Views/AnimatedGIFView.swift"; sourceTree = SOURCE_ROOT; };
-		9308FDAAC31447B6DD466048 /* XLoginSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "XLoginSheetView.swift"; path = "X2GIF/Views/XLoginSheetView.swift"; sourceTree = SOURCE_ROOT; };
-		AB3BDD4D78122F52B04E2C4D /* MediaResultCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MediaResultCard.swift"; path = "X2GIF/Views/MediaResultCard.swift"; sourceTree = SOURCE_ROOT; };
-		28759393C322F08142679C8D /* VideoToGIFTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "VideoToGIFTabView.swift"; path = "X2GIF/Views/VideoToGIFTabView.swift"; sourceTree = SOURCE_ROOT; };
-		775F1E3B20904374AF9873E8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ContentView.swift"; path = "X2GIF/Views/ContentView.swift"; sourceTree = SOURCE_ROOT; };
-		63A1110FE16FBB26787D4561 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ShareViewController.swift"; path = "X2GIFShareExtension/ShareViewController.swift"; sourceTree = SOURCE_ROOT; };
-		04402BD622BA70D0EE5FB99E /* X2GIFTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "X2GIFTests.swift"; path = "X2GIFTests/X2GIFTests.swift"; sourceTree = SOURCE_ROOT; };
-		4B2E1175C9CF554596D9AC47 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "X2GIF/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
-		BCD72A91A8A91D1646840B72 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "X2GIF/Resources/Info.plist"; sourceTree = SOURCE_ROOT; };
-		3508C756232315ECACBFC072 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "X2GIFShareExtension/Info.plist"; sourceTree = SOURCE_ROOT; };
-		D9730C12B890D116AC692E1F /* X2GIF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = X2GIF.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		04402BD622BA70D0EE5FB99E /* X2GIFTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = X2GIFTests.swift; path = X2GIFTests/X2GIFTests.swift; sourceTree = SOURCE_ROOT; };
+		1E2A84720400DB6B127D4D9C /* VideoToGIFConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoToGIFConverter.swift; path = X2GIF/Services/VideoToGIFConverter.swift; sourceTree = SOURCE_ROOT; };
+		213AE738214E84436977F402 /* X2GIFViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = X2GIFViewModel.swift; path = X2GIF/ViewModels/X2GIFViewModel.swift; sourceTree = SOURCE_ROOT; };
+		28759393C322F08142679C8D /* VideoToGIFTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoToGIFTabView.swift; path = X2GIF/Views/VideoToGIFTabView.swift; sourceTree = SOURCE_ROOT; };
+		2DB0180C03541109BA9373B0 /* XLinkParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = XLinkParser.swift; path = X2GIF/Services/XLinkParser.swift; sourceTree = SOURCE_ROOT; };
+		3508C756232315ECACBFC072 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = X2GIFShareExtension/Info.plist; sourceTree = SOURCE_ROOT; };
+		3FDAF6085E43C875A487E605 /* X2GIFApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = X2GIFApp.swift; path = X2GIF/X2GIFApp.swift; sourceTree = SOURCE_ROOT; };
+		4A53ADEB7032AB4ECF2EDD59 /* AnimatedGIFView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AnimatedGIFView.swift; path = X2GIF/Views/AnimatedGIFView.swift; sourceTree = SOURCE_ROOT; };
+		4B2E1175C9CF554596D9AC47 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = X2GIF/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		63A1110FE16FBB26787D4561 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ShareViewController.swift; path = X2GIFShareExtension/ShareViewController.swift; sourceTree = SOURCE_ROOT; };
+		67D02646B85169F3A37C80B1 /* HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HistoryStore.swift; path = X2GIF/Services/HistoryStore.swift; sourceTree = SOURCE_ROOT; };
 		6AEACAF242384FB5992A8D33 /* X2GIFShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = X2GIFShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		775F1E3B20904374AF9873E8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = X2GIF/Views/ContentView.swift; sourceTree = SOURCE_ROOT; };
+		83E50AFD608F85B0BAD8F51E /* XTweetService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = XTweetService.swift; path = X2GIF/Services/XTweetService.swift; sourceTree = SOURCE_ROOT; };
+		8F37EEDBAB9F513102E39A88 /* XWebSessionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = XWebSessionService.swift; path = X2GIF/Services/XWebSessionService.swift; sourceTree = SOURCE_ROOT; };
+		9308FDAAC31447B6DD466048 /* XLoginSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = XLoginSheetView.swift; path = X2GIF/Views/XLoginSheetView.swift; sourceTree = SOURCE_ROOT; };
+		AB3BDD4D78122F52B04E2C4D /* MediaResultCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MediaResultCard.swift; path = X2GIF/Views/MediaResultCard.swift; sourceTree = SOURCE_ROOT; };
+		BCD72A91A8A91D1646840B72 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = X2GIF/Resources/Info.plist; sourceTree = SOURCE_ROOT; };
+		C0EB53C5A4BFCF371FFD8BF5 /* SaveXMediaIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SaveXMediaIntent.swift; path = X2GIF/Intents/SaveXMediaIntent.swift; sourceTree = SOURCE_ROOT; };
+		C99724526843E3874F411DFA /* PhotoLibrarySaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoLibrarySaver.swift; path = X2GIF/Services/PhotoLibrarySaver.swift; sourceTree = SOURCE_ROOT; };
+		D8DF84F49691A08EE1B4C9CC /* XMediaPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = XMediaPipeline.swift; path = X2GIF/Services/XMediaPipeline.swift; sourceTree = SOURCE_ROOT; };
+		D9730C12B890D116AC692E1F /* X2GIF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = X2GIF.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECBD753528010EB3E42E0136 /* TweetMedia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TweetMedia.swift; path = X2GIF/Models/TweetMedia.swift; sourceTree = SOURCE_ROOT; };
 		F430BB78B06133F7836B60AB /* X2GIFTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = X2GIFTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		DB052A693DFA083C97CFD78C /* Frameworks */ = {
+		052F36C85B07C4413249172F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -109,7 +109,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		052F36C85B07C4413249172F /* Frameworks */ = {
+		DB052A693DFA083C97CFD78C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -119,7 +119,7 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		3C9D7F1ECE6B1C2C05B9A223 /*  */ = {
+		3C9D7F1ECE6B1C2C05B9A223 = {
 			isa = PBXGroup;
 			children = (
 				FDBDEEC77EA1DB023A30F615 /* X2GIF */,
@@ -129,6 +129,22 @@
 			);
 			sourceTree = "<group>";
 		};
+		45384135A2FD9050A0DA928E /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				C0EB53C5A4BFCF371FFD8BF5 /* SaveXMediaIntent.swift */,
+			);
+			name = Intents;
+			sourceTree = "<group>";
+		};
+		473E9AE826C136CF2C8CCF5E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				213AE738214E84436977F402 /* X2GIFViewModel.swift */,
+			);
+			name = ViewModels;
+			sourceTree = "<group>";
+		};
 		5ADE8A4128725EB9150C196B /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -136,29 +152,24 @@
 				6AEACAF242384FB5992A8D33 /* X2GIFShareExtension.appex */,
 				F430BB78B06133F7836B60AB /* X2GIFTests.xctest */,
 			);
-			name = "Products";
+			name = Products;
 			sourceTree = "<group>";
 		};
-		FDBDEEC77EA1DB023A30F615 /* X2GIF */ = {
+		5B7A85A1E3178A6C3ECC196C /* X2GIFShareExtension */ = {
 			isa = PBXGroup;
 			children = (
-				3FDAF6085E43C875A487E605 /* X2GIFApp.swift */,
-				A74CCDBE20791B628DB62C8F /* Models */,
-				8791359D02BE9AE7B526FAA0 /* Services */,
-				45384135A2FD9050A0DA928E /* Intents */,
-				473E9AE826C136CF2C8CCF5E /* ViewModels */,
-				B958EECD3F56713F03D1E117 /* Views */,
-				BD33565BBC18E722AF04078C /* Resources */,
+				63A1110FE16FBB26787D4561 /* ShareViewController.swift */,
+				3508C756232315ECACBFC072 /* Info.plist */,
 			);
-			name = "X2GIF";
+			name = X2GIFShareExtension;
 			sourceTree = "<group>";
 		};
-		A74CCDBE20791B628DB62C8F /* Models */ = {
+		616A58DA5262901E63F04149 /* X2GIFTests */ = {
 			isa = PBXGroup;
 			children = (
-				ECBD753528010EB3E42E0136 /* TweetMedia.swift */,
+				04402BD622BA70D0EE5FB99E /* X2GIFTests.swift */,
 			);
-			name = "Models";
+			name = X2GIFTests;
 			sourceTree = "<group>";
 		};
 		8791359D02BE9AE7B526FAA0 /* Services */ = {
@@ -172,23 +183,15 @@
 				8F37EEDBAB9F513102E39A88 /* XWebSessionService.swift */,
 				D8DF84F49691A08EE1B4C9CC /* XMediaPipeline.swift */,
 			);
-			name = "Services";
+			name = Services;
 			sourceTree = "<group>";
 		};
-		45384135A2FD9050A0DA928E /* Intents */ = {
+		A74CCDBE20791B628DB62C8F /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				C0EB53C5A4BFCF371FFD8BF5 /* SaveXMediaIntent.swift */,
+				ECBD753528010EB3E42E0136 /* TweetMedia.swift */,
 			);
-			name = "Intents";
-			sourceTree = "<group>";
-		};
-		473E9AE826C136CF2C8CCF5E /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				213AE738214E84436977F402 /* X2GIFViewModel.swift */,
-			);
-			name = "ViewModels";
+			name = Models;
 			sourceTree = "<group>";
 		};
 		B958EECD3F56713F03D1E117 /* Views */ = {
@@ -200,7 +203,7 @@
 				4A53ADEB7032AB4ECF2EDD59 /* AnimatedGIFView.swift */,
 				9308FDAAC31447B6DD466048 /* XLoginSheetView.swift */,
 			);
-			name = "Views";
+			name = Views;
 			sourceTree = "<group>";
 		};
 		BD33565BBC18E722AF04078C /* Resources */ = {
@@ -209,48 +212,26 @@
 				4B2E1175C9CF554596D9AC47 /* Assets.xcassets */,
 				BCD72A91A8A91D1646840B72 /* Info.plist */,
 			);
-			name = "Resources";
+			name = Resources;
 			sourceTree = "<group>";
 		};
-		5B7A85A1E3178A6C3ECC196C /* X2GIFShareExtension */ = {
+		FDBDEEC77EA1DB023A30F615 /* X2GIF */ = {
 			isa = PBXGroup;
 			children = (
-				63A1110FE16FBB26787D4561 /* ShareViewController.swift */,
-				3508C756232315ECACBFC072 /* Info.plist */,
+				3FDAF6085E43C875A487E605 /* X2GIFApp.swift */,
+				A74CCDBE20791B628DB62C8F /* Models */,
+				8791359D02BE9AE7B526FAA0 /* Services */,
+				45384135A2FD9050A0DA928E /* Intents */,
+				473E9AE826C136CF2C8CCF5E /* ViewModels */,
+				B958EECD3F56713F03D1E117 /* Views */,
+				BD33565BBC18E722AF04078C /* Resources */,
 			);
-			name = "X2GIFShareExtension";
-			sourceTree = "<group>";
-		};
-		616A58DA5262901E63F04149 /* X2GIFTests */ = {
-			isa = PBXGroup;
-			children = (
-				04402BD622BA70D0EE5FB99E /* X2GIFTests.swift */,
-			);
-			name = "X2GIFTests";
+			name = X2GIF;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C9F45524962D088FBA96DA08 /* X2GIF */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 167DB007BBECE054C32556F9 /* Build configuration list for PBXNativeTarget "X2GIF" */;
-			buildPhases = (
-				41ED05EA83389923FAF933EC /* Sources */,
-				DB052A693DFA083C97CFD78C /* Frameworks */,
-				958DBBA97004D87E8629DCC9 /* Resources */,
-				2A46BAF120EFB711D03B9F6B /* Embed Foundation Extensions */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				21254882B7825D3C211AC465 /* PBXTargetDependency */,
-			);
-			name = X2GIF;
-			productName = X2GIF;
-			productReference = D9730C12B890D116AC692E1F /* X2GIF.app */;
-			productType = "com.apple.product-type.application";
-		};
 		536AD4C09FE2C12CF3DF32DF /* X2GIFShareExtension */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7EFABCA93A1D0993C186CE6C /* Build configuration list for PBXNativeTarget "X2GIFShareExtension" */;
@@ -286,6 +267,25 @@
 			productReference = F430BB78B06133F7836B60AB /* X2GIFTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		C9F45524962D088FBA96DA08 /* X2GIF */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 167DB007BBECE054C32556F9 /* Build configuration list for PBXNativeTarget "X2GIF" */;
+			buildPhases = (
+				41ED05EA83389923FAF933EC /* Sources */,
+				DB052A693DFA083C97CFD78C /* Frameworks */,
+				958DBBA97004D87E8629DCC9 /* Resources */,
+				2A46BAF120EFB711D03B9F6B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				21254882B7825D3C211AC465 /* PBXTargetDependency */,
+			);
+			name = X2GIF;
+			productName = X2GIF;
+			productReference = D9730C12B890D116AC692E1F /* X2GIF.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -296,15 +296,15 @@
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					C9F45524962D088FBA96DA08 = {
-						CreatedOnToolsVersion = 16.0;
-					};
 					536AD4C09FE2C12CF3DF32DF = {
 						CreatedOnToolsVersion = 16.0;
 					};
 					8F7F0C9097471E70AAAA241B = {
 						CreatedOnToolsVersion = 16.0;
 						TestTargetID = C9F45524962D088FBA96DA08;
+					};
+					C9F45524962D088FBA96DA08 = {
+						CreatedOnToolsVersion = 16.0;
 					};
 				};
 			};
@@ -330,11 +330,10 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		958DBBA97004D87E8629DCC9 /* Resources */ = {
+		3B913163F8EDA314D97DE493 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				47BAD4D684F39C0D92B31299 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -345,10 +344,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		3B913163F8EDA314D97DE493 /* Resources */ = {
+		958DBBA97004D87E8629DCC9 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				47BAD4D684F39C0D92B31299 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -418,6 +418,94 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		5D7977E946686638EB4B0BD7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = HFM3UH83C6;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = X2GIF/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.kamichen.x2gif;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5E5EA0BF84BA4AD68DE3E052 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = HFM3UH83C6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = X2GIFShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.kamichen.x2gif.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7371A6B6FA3DC61535FF98BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = HFM3UH83C6;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = X2GIF/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.kamichen.x2gif;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8ACB53E6518B7C747E0A71FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = HFM3UH83C6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = X2GIFShareExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.kamichen.x2gif.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		DA925284BA893A0B7CD58824 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -426,19 +514,19 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_VERSION = 5.0;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_TESTABILITY = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				ONLY_ACTIVE_ARCH = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -450,83 +538,36 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 5.0;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
 		};
-		7371A6B6FA3DC61535FF98BB /* Debug */ = {
+		F64A9A6423A015A33485BAFD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				COMBINE_HIDPI_IMAGES = YES;
-				ENABLE_APP_SANDBOX = NO;
-				ENABLE_HARDENED_RUNTIME = NO;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = X2GIF/Resources/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.x2gif.app;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = HFM3UH83C6;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.kamichen.x2gif.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SUPPORTS_MACCATALYST = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		5D7977E946686638EB4B0BD7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				COMBINE_HIDPI_IMAGES = YES;
-				ENABLE_APP_SANDBOX = NO;
-				ENABLE_HARDENED_RUNTIME = NO;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = X2GIF/Resources/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.x2gif.app;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SUPPORTS_MACCATALYST = NO;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		8ACB53E6518B7C747E0A71FA /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = X2GIFShareExtension/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.x2gif.app.ShareExtension;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		5E5EA0BF84BA4AD68DE3E052 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = X2GIFShareExtension/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.x2gif.app.ShareExtension;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				TARGETED_DEVICE_FAMILY = "1,2";
+				"TEST_HOST[sdk=iphoneos*]" = "$(BUILT_PRODUCTS_DIR)/X2GIF.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/X2GIF";
+				"TEST_HOST[sdk=iphonesimulator*]" = "$(BUILT_PRODUCTS_DIR)/X2GIF.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/X2GIF";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/X2GIF.app/Contents/MacOS/X2GIF";
 			};
 			name = Release;
 		};
@@ -534,9 +575,14 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = HFM3UH83C6;
 				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.x2gif.app.tests;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.kamichen.x2gif.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -546,39 +592,23 @@
 			};
 			name = Debug;
 		};
-		F64A9A6423A015A33485BAFD /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.x2gif.app.tests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				TARGETED_DEVICE_FAMILY = "1,2";
-				"TEST_HOST[sdk=iphoneos*]" = "$(BUILT_PRODUCTS_DIR)/X2GIF.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/X2GIF";
-				"TEST_HOST[sdk=iphonesimulator*]" = "$(BUILT_PRODUCTS_DIR)/X2GIF.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/X2GIF";
-				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/X2GIF.app/Contents/MacOS/X2GIF";
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		ABB93FBCC15575B117D00B01 /* Build configuration list for PBXProject "X2GIF" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				DA925284BA893A0B7CD58824 /* Debug */,
-				DE0782D262A66EE774C897C3 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		167DB007BBECE054C32556F9 /* Build configuration list for PBXNativeTarget "X2GIF" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				7371A6B6FA3DC61535FF98BB /* Debug */,
 				5D7977E946686638EB4B0BD7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4BCA38363EA2CC644FDCA7B3 /* Build configuration list for PBXNativeTarget "X2GIFTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB1B9A5A7F68CFFF60C1F15F /* Debug */,
+				F64A9A6423A015A33485BAFD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -592,11 +622,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4BCA38363EA2CC644FDCA7B3 /* Build configuration list for PBXNativeTarget "X2GIFTests" */ = {
+		ABB93FBCC15575B117D00B01 /* Build configuration list for PBXProject "X2GIF" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				FB1B9A5A7F68CFFF60C1F15F /* Debug */,
-				F64A9A6423A015A33485BAFD /* Release */,
+				DA925284BA893A0B7CD58824 /* Debug */,
+				DE0782D262A66EE774C897C3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
