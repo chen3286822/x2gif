@@ -519,6 +519,20 @@ private struct SettingsSheetView: View {
             Form {
                 Section("自动化") {
                     Toggle("打开 App 自动识别剪贴板 X 链接", isOn: $viewModel.autoDetectClipboard)
+                    #if os(iOS)
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("关闭“是否允许粘贴”弹窗")
+                            .font(.subheadline.weight(.medium))
+                        Text("受 iOS 隐私机制限制，请在系统“设置 → X2GIF → 从其他 App 粘贴”中选择“允许”，即可永久免弹窗自动识别。")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                        Button("前往系统设置开启“允许粘贴”") {
+                            viewModel.openSystemSettings()
+                        }
+                        .font(.caption.weight(.semibold))
+                    }
+                    .padding(.vertical, 2)
+                    #endif
                     Picker("默认 GIF 微信压缩档位", selection: $viewModel.selectedPreset) {
                         ForEach(GIFExportPreset.allCases) { preset in
                             Text("\(preset.title) (\(preset.badgeText))").tag(preset)

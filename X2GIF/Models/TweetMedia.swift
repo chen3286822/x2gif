@@ -116,25 +116,27 @@ enum GIFExportPreset: String, CaseIterable, Identifiable, Codable, Sendable {
     }
 
     /// Progressive quality ladder (maxDimension, targetFPS).
-    /// Converter starts at the first tier and steps down automatically if file size exceeds `maxFileSizeBytes`.
+    /// Prioritizes keeping pixel dimensions large enough for WeChat's full GIF bubble width (≥320–360px)
+    /// by lowering FPS first before shrinking resolution.
     var compressionLadder: [(maxDimension: CGFloat, fps: Double)] {
         switch self {
         case .wechatSticker:
             return [
-                (400, 15),
-                (340, 12),
-                (280, 10),
-                (220, 9),
-                (180, 8),
-                (150, 7)
+                (400, 14),
+                (380, 11),
+                (360, 9),
+                (340, 7),
+                (320, 6),
+                (260, 6),
+                (200, 6)
             ]
         case .wechatChat:
             return [
                 (560, 18),
                 (480, 15),
-                (400, 12),
-                (320, 10),
-                (260, 9)
+                (440, 12),
+                (380, 10),
+                (340, 8)
             ]
         case .original:
             return [
